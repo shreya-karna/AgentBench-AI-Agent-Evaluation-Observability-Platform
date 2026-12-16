@@ -1,6 +1,6 @@
 from fastapi.testclient import TestClient
 
-from agentbench.api import app, store
+from agentbench.api import app
 
 client = TestClient(app)
 
